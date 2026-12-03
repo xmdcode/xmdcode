@@ -7,9 +7,8 @@ By day I'm a full stack app developer at [Pandectes](https://pandectes.io), buil
 ## What I build
 
 - **Shopify stores and themes:** new stores, redesigns and custom Liquid themes, with sections you can edit yourself in the theme editor. [See my work](https://www.xmdcode.com/projects).
-- **Shopify apps:** custom apps for product options, bundles, workflows, shipping, payments and marketing, built with React Router (Remix) and TypeScript.
+- **Shopify apps:** custom apps for product options, bundles, workflows, shipping, payments and marketing.
 - **Shopify speed:** faster stores on mobile, fewer apps, cleaner themes, better Core Web Vitals.
-- **Headless commerce:** MedusaJS backends with Next.js storefronts.
 - **Websites for local businesses:** fast sites with your services, hours, map and contact form, for one low yearly fee. [Websites for local businesses](https://www.xmdcode.com/websites).
 
 ## Open source
